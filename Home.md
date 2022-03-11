@@ -2,7 +2,7 @@ Welcome to the computational-social-science-cookbook wiki!
 
 ## Rationale 
 
-Conventionally, for us (the social scientists) we start the research process by generating research questions based on our previous knowledge and theories in the field and that is still the way to go about it. But, from a --what is the philosophical term for nature guiding inquiry?-- perspective, it is also possible that our observations of the world can guide our research questions. 
+Conventionally, for us (the social scientists) we start the research process by generating research questions based on our previous knowledge and theories in the field and that is still the way to go about it. But, from an epistomological perspective, it is also possible that our observations of the world can guide our research questions. 
 
 At this point, we are limited in how we see the world: we don't know what we don't know. For example, for someone who does not know that Twitter data can be collected and analyzed to capture data about the state of the world, this will most likely now going to be a topic for a research question. Once you start seeing what can be data in the world, it starts shaping our ideas of what is "researchable". Here is a process that we propose that you will get started learning and getting excited about in this book: 
 
