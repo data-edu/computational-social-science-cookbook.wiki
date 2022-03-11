@@ -1,0 +1,39 @@
+# Introduction
+A fun description of the data that is available out in the wild for the social scientists. For example, student reflections.
+
+# Data
+## How does the data look?
+It **definitely** needs to have a text column. It can also have other variables entered (maybe add a screenshot).
+
+## How can you get this data?
+From your classrooms, out in the wild (Twitter). Even scraping web pages, etc.
+
+# Getting Started with Research
+## Research Questions
+Now that you know how and where you can get text data, and how you can create a data file, now let's talk about what kind of research questions you can ask to analyze it. For example, you can ask the following **descriptive** questions:
+
+* What are the most common words? 
+* What are the most common word pairs?
+* Are there groups of words that are related together? What do those clusters look like?
+
+On a more **inferential** sense, you can use text data as "quantitative" data. We will not go into the detail of this process here, but simply put, by looking at the occurrence statistics (e.g., TF-IDF stands for Term Frequency Inverse Document Frequency), we can see if they have predictive power over some outcome measures. For example, in a setting where you have a pre-post design to collect student knowledge gain data, but also captured students reflections along the way, you can ask the following question. 
+* What are the words that predict student knowledge gains?
+* _Silge's YouTube videos can give us some example questions too._
+
+## Analyses
+Now that you have a research question, let's see what we need to analyze our data. 
+
+**DESCRIBE THE R WORKFLOW UNTIL RESULTS ARE PRODUCED.** Including graphs etc.
+
+# The Write Up
+We know have a very interesting research question, good data to analyze, and our results of the data analyses at hand. How do we write our key sections for our paper:
+* Methods
+* Results
+* Discussions is up to you :)
+
+## Sample **Data Analyses** section for Methods for Text Analyses
+To analyze student reflection data, we first......Then, using XYZ package (CITE), we conducted xyz analyses. 
+
+## Results
+We conducted XYZ analyses to understand what features of student reflections predicted their knowledge gains. Our results indicated that XYZ. These are the important statistics to report and this is what they mean.  
+
