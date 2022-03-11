@@ -30,7 +30,7 @@ For working professional like us, we think this book can serve as a fun summer r
 
 We hope that you join us in this journey and this works help opening up new doors/embarking on a journey/getting started.
 
-Here is a sample template page: 
+[Here is a sample template page](https://github.com/data-edu/computational-social-science-cookbook/wiki/Template-Chapter-(Text)) 
 
 
 notes: 
