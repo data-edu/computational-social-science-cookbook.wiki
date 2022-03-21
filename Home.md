@@ -1,6 +1,7 @@
-Welcome to the computational-social-science-cookbook wiki!
+**Computational Social Science Cookbook**
+*Mete Akcaoglu and Joshua Rosenberg*
 
-## Rationale 
+## Background and Rationale for the Book
 
 Conventionally, for us (the social scientists) we start the research process by generating research questions based on our previous knowledge and theories in the field and that is still the way to go about it. But, from an epistemological perspective, it is also possible that our observations of the world can guide our research questions. 
 
@@ -8,15 +9,20 @@ At this point, we are limited in how we see the world: we don't know what we don
 
 ![Untitled Diagram drawio](https://user-images.githubusercontent.com/19328426/157736900-5654d61b-3687-4225-8ae8-cc417f3ddf18.png)
 
-We are writing this book because, in the past few years, what we described above has started happening for us. We have published work on Twitter data, Social Network analyses, natural language processing, and machine learning that was only possible after we learned what kind of data already existed around us. We thought other social scientists may benefit from a resource that not only tells them what is available as data but also guides them through a pseudo research journey along with us. We hope that along this journey you will develop your own research questions, and maybe even replicate some of the studies we imagined in this book.
+We are writing this book because in the past few years what we described above has started happening for us. We have published work on Twitter data, Social Network analyses, natural language processing, and machine learning that was only possible after we learned what kind of data already existed around us. We thought other social scientists may benefit from a resource that not only tells them what is available as data but also guides them through a pseudo research journey along with us. We hope that along this journey you will develop your own research questions, and maybe even replicate some of the studies we imagined in this book.
 
 The second most important aspect of this book that doesn't exist out in wild is the "cookbook" process where we work through the research design and reporting process. To do that, for each new computational research method, we follow this process: 
-1. start with what makes good data for that analysis
-2. see what the data looks like (what it **has to **have, and what it can have)
-3. formulate sample research questions.
-4. go through the analyses in R
-5. provide a sample write up for Methods
-6. provide a sample write up for Results
+
+1. Start with what makes good data for that analysis
+2. See what the data looks like (what it **has to **have, and what it can have)
+3. Formulate sample research questions.
+4. Go through the analyses in R
+5. Provide a sample write up for Methods
+6. Provide a sample write up for Results
+
+## Template page for each recipe in the cookbook
+
+[Here is a sample template page](https://github.com/data-edu/computational-social-science-cookbook/wiki/Template-Chapter-(Text)) 
 
 
 ## Who is this book for?  
