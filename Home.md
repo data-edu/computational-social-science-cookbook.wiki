@@ -27,7 +27,8 @@ We imagine that this book can become a part of doctoral coursework for future re
 
 For working professional like us, we think this book can serve as a fun summer reading to rejuvenate and get excited for new research. At the same time, we also envision this book as a guide book to keep on the side and frequently refer to, as researchers write up their work using these new methods.
 
-# To sum up
+## Summary 
+
 * This book will provide new ways to look at the world and fomulate RQs
 * It will guide through the research process for each new method (including, friendly data organization tips, template for writing up and sharing this
 
