@@ -19,7 +19,7 @@ The second most important aspect of this book that doesn't exist out in wild is 
 6. provide a sample write up for Results
 
 
-##Who is this book for?  
+## Who is this book for?  
 
 This book will be beginner friendly but not for 0 beginners. We will dedicate the initial chapters to take you to resources that will help you get started. But, to make sense of this book, you should have basic research design knowledge, basic statistical knowledge, and a basic understanding of R and R Studio. At the same time, this book will not be for experts or expertise. There are already many great resources that delve into the topics that we cover (e.g., Silge's book on using text data for machine learning).
 
