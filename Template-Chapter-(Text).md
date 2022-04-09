@@ -12,7 +12,7 @@ From your classrooms, out in the wild (Twitter). Even scraping web pages, etc.
 
 # Getting Started with Research
 ## Research Questions
-Now that you know how and where you can get text data, and how you can create a data file, now let's talk about what kind of research questions you can ask to analyze it. For example, you can ask the following **descriptive** questions:
+Now that you know how and where you can get text data, and how you can create a data file, now let's talk about what kind of research questions you can ask to analyze it. For example, you can ask the following **descriptive** questions, which can also help triangulate the results (add another layer of evidence):
 
 * What are the most common words? 
 * What are the most common word pairs?
