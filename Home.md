@@ -1,5 +1,5 @@
 **Computational Social Science Cookbook**  
-*Mete Akcaoglu and Joshua Rosenberg*  
+*Mete Akcaoglu, Joshua Rosenberg, Alex Lishinski*  
 
 ## Background and Rationale for the Book
 
