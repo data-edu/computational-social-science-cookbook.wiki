@@ -23,6 +23,8 @@ On a more **inferential** sense, you can use text data as "quantitative" data. W
 * What are the words that predict student knowledge gains?
 * _Silge's YouTube videos can give us some example questions too._
 
+Using student exit ticket reflections for "teaching analytics" and fidelity (e.g., "what did you learn today?" -> analyze text data to see what the students perceived that day's lesson to be about).
+
 ## Analyses
 Now that you have a research question, let's see what we need to analyze our data. 
 * dictionary based
