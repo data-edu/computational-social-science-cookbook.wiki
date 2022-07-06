@@ -1,4 +1,4 @@
-The titles should focus on the types of data. For example, "How to collect and analyze text data using computational methods"?
+We would have big sections like "text data" and under the section, we would have the smaller specific chapters (e.g., dictionary-based approaches). The titles should focus on the types of data. For example, "How to collect and analyze text data using computational methods"?
 
 # Introduction
 A fun description of the data that is available out in the wild for the social scientists. For example, student reflections.
