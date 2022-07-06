@@ -25,6 +25,11 @@ On a more **inferential** sense, you can use text data as "quantitative" data. W
 
 ## Analyses
 Now that you have a research question, let's see what we need to analyze our data. 
+* dictionary based
+* frequency based
+* lexical features (complexity scores)
+* topic modeling
+* Supervised Machine Learning
 
 **DESCRIBE THE R WORKFLOW UNTIL RESULTS ARE PRODUCED.** Including graphs etc.
 
